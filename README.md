@@ -1,6 +1,6 @@
 ![Baresip Touch Softphone GUI](ansicht.png)
 
-# 24-96 high resolution Audio Upgrade 
+# 24bit-96kHz high resolution Audio Upgrade 
 In ~/.baresip/config: 
  
 audio_codecs            L24/96000/2  
