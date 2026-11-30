@@ -10,3 +10,7 @@ auenc_format            s24_3le
 audec_format            s24_3le  
 module                  l24.so  
 module                  gzrtp.so  
+  
+In ~/.baresip/accounts:
+  
+<sip:deinuser@deinedomain>;ptime=2;mediaenc=zrtp;answermode=manual
